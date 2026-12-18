@@ -40,7 +40,7 @@ Aplicativo desktop desenvolvido em **Python** com **PyQt5** para acompanhamento 
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/Patricio-python/-MeuIMC.git
+   git clone https://github.com/Patricio-python/MeuIMC.git
    cd -MeuIMC
    ```
 
